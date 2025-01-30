@@ -1,4 +1,4 @@
-**Audrey Ng(CEO) **
+**Audrey Ng(CEO)**
 ![](IMG_8399.png)
 
 **Briana Harvey(VP of Engagement)**
